@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import java.util.Arrays;
 import java.util.Scanner;
 
@@ -42,3 +43,44 @@ public class Main {
 
     }
 }
+=======
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.Scanner;
+
+//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
+// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+public class Main {
+    public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+int n = sc.nextInt();
+ Solution sol = new Solution();
+        System.out.println( sol.isPalindrome(n));
+    }
+}
+class Solution {
+    public boolean isPalindrome(int x) {
+     boolean isPalindrome = false;
+        if(x<0) return isPalindrome;
+        if (x ==0){isPalindrome = true;
+        return isPalindrome;}
+            ArrayList<Integer> revdigits = new ArrayList<>();
+        while(x>0){
+        revdigits.add(x%10);
+        x/=10;
+        }
+        ArrayList<Integer> digits = new ArrayList<>(revdigits);
+
+        // Reverse the new list
+        Collections.reverse(revdigits);
+
+        for (int i = 0; i <digits.size() ; i++) {
+
+            if(!revdigits.get(i).equals(digits.get(i))) {
+               return isPalindrome = false;
+            }}
+             return isPalindrome= true;
+
+    }}
+
+ (solve  isPalindrome problem)
